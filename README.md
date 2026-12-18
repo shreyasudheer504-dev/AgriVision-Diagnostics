@@ -139,7 +139,13 @@ Compare model generalization across three evaluation setups using **Macro F1-Sco
 
   ## Author
 
-**1. Lakshmi Priya P V**
+## Group Members
+
+**1. Shreya Sudheer U**
+
+**2. Lakshmi Priya P V**
+
+**3. Malavika P Raju**
 
 Computer Science and Engineering
 
@@ -147,6 +153,7 @@ APJ Abdul Kalam Technological University (KTU)
 
 MES College of Engineering
 
+Computer Science Engineering Student
 **Areas of Interest:**
 
 - Artificial Intelligence
@@ -157,7 +164,7 @@ MES College of Engineering
 
 **Connect With Me**
 
-- LinkedIn: https://www.linkedin.com/in/lakshmi-priya-p-v-a37423360/
-- GitHub: https://github.com/lakshmi632
+- LinkedIn: https://www.linkedin.com/in/shreya-sudheer-7641b9345/
+- GitHub: https://github.com/shreyasudheer504-dev
 
 ---
